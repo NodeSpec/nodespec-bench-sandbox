@@ -1,7 +1,7 @@
 {
   "modelVersion": 3,
   "generatedBy": "nodespec",
-  "modelHash": "6edb7a2148e8abd17e691143ec7cfce1d903b3409b4e2c89b49ce258ff4ef392",
+  "modelHash": "98d4f1c312b4211008c86fe5f123f3598a98671ce46eeb3cf85143e711324df5",
   "nodes": [
     {
       "id": "34efd966-87fe-4c20-a161-f88db1853585",
@@ -34,6 +34,12 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "409a00d4-d4d6-4848-a7b2-68b514476263",
+      "nodeId": "34efd966-87fe-4c20-a161-f88db1853585",
+      "path": "src/features/squash.ts",
+      "kind": "source"
+    },
     {
       "id": "4db1c039-a527-4a2e-9a22-d54da91bcfba",
       "nodeId": "34efd966-87fe-4c20-a161-f88db1853585",
