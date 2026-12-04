@@ -1,0 +1,50 @@
+{
+  "modelVersion": 3,
+  "generatedBy": "nodespec",
+  "modelHash": "6edb7a2148e8abd17e691143ec7cfce1d903b3409b4e2c89b49ce258ff4ef392",
+  "nodes": [
+    {
+      "id": "34efd966-87fe-4c20-a161-f88db1853585",
+      "type": "backend-service",
+      "label": "API Service",
+      "contentHash": "559fe33da76c9dabf8d8a7d233d02c483159b360fa4d5aaf47276e69591f4443"
+    },
+    {
+      "id": "4e6ac99c-cd31-454a-858d-b37447160bdd",
+      "type": "database",
+      "label": "Primary Database",
+      "contentHash": "9816453883192c3412e7c2177de428ff35eea2b7dde4a7f2ca20465b1089ec6f"
+    }
+  ],
+  "edges": [
+    {
+      "id": "3d192bbc-f91b-4e87-b31d-e832cbf14531",
+      "source": "34efd966-87fe-4c20-a161-f88db1853585",
+      "target": "4e6ac99c-cd31-454a-858d-b37447160bdd",
+      "contractId": "ae1ee8bf-f26f-46b5-bb2b-0308dcfe99ce",
+      "contentHash": "78b4c8ce0d3e415e6d2b743bea26f6d4486777ebb37b8deb0850fb32107f6d9d"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "ae1ee8bf-f26f-46b5-bb2b-0308dcfe99ce",
+      "kind": "sql",
+      "name": "Task storage queries",
+      "contentHash": "22bae87759cac764b1eabaa99be1c6c2921c70fc8ada6b078188992a6a419dd0"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "4db1c039-a527-4a2e-9a22-d54da91bcfba",
+      "nodeId": "34efd966-87fe-4c20-a161-f88db1853585",
+      "path": ".nodespec/tasks/api-service.task.md",
+      "kind": "task"
+    },
+    {
+      "id": "4de1562e-ac37-430d-8cbc-8bb495029d8e",
+      "nodeId": "34efd966-87fe-4c20-a161-f88db1853585",
+      "path": "src/api/index.ts",
+      "kind": "source"
+    }
+  ]
+}
