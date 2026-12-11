@@ -1,7 +1,7 @@
 {
   "modelVersion": 3,
   "generatedBy": "nodespec",
-  "modelHash": "12f9a4295f20b6dd8ae4b6fa1564448392d048215829e533f78f43361c660aea",
+  "modelHash": "a943a9ebae57f3fb8f983a9d2719865811776881e1ca6a4e74054fa926be6f77",
   "nodes": [
     {
       "id": "30c01763-6c10-4448-9a5a-05e5bb71c716",
@@ -45,6 +45,12 @@
       "nodeId": "30c01763-6c10-4448-9a5a-05e5bb71c716",
       "path": ".nodespec/tasks/api-service.task.md",
       "kind": "task"
+    },
+    {
+      "id": "5ecf1bbe-7374-4321-9956-2d1211a66542",
+      "nodeId": "30c01763-6c10-4448-9a5a-05e5bb71c716",
+      "path": "src/features/squash.ts",
+      "kind": "source"
     }
   ]
 }
