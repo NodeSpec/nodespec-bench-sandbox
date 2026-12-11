@@ -1,7 +1,7 @@
 {
   "modelVersion": 3,
   "generatedBy": "nodespec",
-  "modelHash": "b8f0b5bef5a7ff93c3057a98c469c76de0b8fd46c50b6621bc26304d5f42e86b",
+  "modelHash": "a97cc727195a144719e2c817aebf271411427643e45302f471228d7894e364b7",
   "nodes": [
     {
       "id": "4efe1f19-c960-42f3-8e10-8584ec37154f",
@@ -34,6 +34,12 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "0bbc224a-4b41-4642-89c8-a38cb6ef95c0",
+      "nodeId": "4efe1f19-c960-42f3-8e10-8584ec37154f",
+      "path": "src/features/rebase.ts",
+      "kind": "source"
+    },
     {
       "id": "5095c5c7-c0c7-4181-8d82-39f59baa2c55",
       "nodeId": "4efe1f19-c960-42f3-8e10-8584ec37154f",
